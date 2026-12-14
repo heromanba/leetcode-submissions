@@ -1,9 +1,7 @@
 class Solution:
     def grayCode(self, n: int) -> list[int]:
-        ret = []
-
-        tot = 1 << n
-        for i in range(tot):
-            ret.append(i^(i>>1))
-        
+        ret = [0]
+        for i in range(n):
+            for n in reversed(ret):
+                ret.append(n | 1<<i)
         return ret
