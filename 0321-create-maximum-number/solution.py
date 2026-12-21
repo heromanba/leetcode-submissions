@@ -7,7 +7,7 @@ class Solution:
             max_num1 = self._get_max_num(nums1, ptr1)
             max_num2 = self._get_max_num(nums2, k-ptr1)
             curr = self._merge_two_max(max_num1, max_num2)
-            print(lower, upper, max_num1, max_num2, curr)
+            # print(lower, upper, max_num1, max_num2, curr)
             if result is None or curr > result:
                 result = curr
         return result
